@@ -9,5 +9,7 @@ Según indicaciones del día de la revisión se incluyen por separado los dos eq
 Se eliminan bastantes requisitos considerados el día de la revisión como historias de usuario en lugar de requisitos.
 Se trasladan los referentes a kafka y otras aplicaciones requeridas a restricciones, en lugar de requisitos
 
+7. Ámbito del sistema y contexto
+Esta parte sufre una importante modificación al cambiar el enfoque de la aplicación. En un principio estaba pensada para utilizar una única base de datos, y según se avanza en el desarrollo, se ve el mejor aprovechamiento de Agents como microservicio con su propia base de datos (la cual se recarga mediante Loader en modo bach), teniendo entonces otra base de datos más compartida entre InciMaganer e IndiDashboard.
 
 

@@ -17,8 +17,11 @@ Con los cambios en el punto 5, hay que rehacer este punto.
 
 ## 9. Vistas
 la tabla de este punto pasa a ser el índice de las vistas. Se añade la columna restricciones.
+
+### 9.1. Vista Contexto
 El diagrama cambia totalmente al haber ahora dos bases de datos. Se incluye a kafka como módulo.
 Se rehace el punto entero.
+
 
 
 

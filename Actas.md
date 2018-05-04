@@ -58,4 +58,24 @@ Tratamos también mejoras en el aspecto del cuadro de mando, adaptándolo más a
 
 Acordamos repartirnos el trabajo pendiente de la forma más eficiente posible, según los conocimientos de cada uno. Queda reflejado en las issues en los distintos repositorios del proyecto.
 
+# Acta nº5 (04/05/2018)
 
+Asistentes:
+* Pelayo
+* Fran
+* Saúl
+* Amelia
+* Álvaro
+
+Reunión de cara a la próxima entrega (entrega final) de la documentación del proyecto.
+Hacemos resumen de la situación actual:
+Los módulos están casi listos, las incidencias se envían (vía web, chatbol y serv REST) de InciManager a InciDashboard usando kafka. Saúl programa un envío de incidencias automático de sensores cada cierto tiempo que ya está funcionando. El cuadro de mando, tras la última modificacion de Fran ya muestra las incidencias de kafka al instante. 
+Las pruebas de despliegue usando Docker de Álvaro le han dado problemas, Saúl está probando en AWS. Pelayo sigue con las pruebas de Selenium tras dejar listo en formulario de incidencias web, Amelia con Gatling y avanzando en la documentación.
+
+Hablamos sobre la tutoría con Aquilino el pasado viernes, haciendo incapié en los puntos de la rúbrica que debemos contemplar. Hablamos sobre tener muy claros los requisitos, restricciones y escenarios, para poder trazarlos en el docuento de cara al día de la revisión.
+Acordamos dar importancia a las pruebas para poder anexar cuantas más mejor al documento.
+
+Repartimos lo que queda de documentación según se puede ver en las issues.
+
+
+Como nos quedan unas dudas, la terminar la reunión vamos al despacho de Aquilino.

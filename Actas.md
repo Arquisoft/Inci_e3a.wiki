@@ -79,3 +79,22 @@ Repartimos lo que queda de documentación según se puede ver en las issues.
 
 
 Como nos quedan unas dudas, la terminar la reunión vamos al despacho de Aquilino.
+
+
+# Acta nº6 (06/05/2018)
+
+Asistentes (reunión por skype):
+* Pelayo
+* Fran
+* Saúl
+* Amelia
+* Álvaro
+
+Reunión de revisión del documento de arquitectura:
+Los cinco miembros del equipo nos reunimos para hacer una revisión completa del documento antes de la entrega.
+Revisamos todos los puntos, modificamos los errores encontrados, añadimos nuevos requisitos, cambiamos escenarios, BPMN.
+Una vez terminado, preparamos el resto de ficheros requeridos según instrucciones del campus virtual, y lo subimos en la tarea correspondiente.
+
+Comentamos brevemente qué falta por hacer para el miércoles (día de la presentación) y cómo repartir el trabajo (ver issues).
+
+Quedamos en hacer el lunes otra reunión.
